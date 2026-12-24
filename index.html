@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>RGUKT CAMPUS CANTEEN</h1>
+<p>Welcome! Order your favourite food.</p>
+
+<hr>
+
+<h2>1. Variables and Scope</h2>
+
+<button onclick="variables()">Explore Variables</button>
+
+<p id="voutput"></p>
+
+<hr>
+
+<h2>2. JavaScript Functions</h2>
+
+<button onclick="normalFunction()">Normal Function</button>
+<button onclick="expressionFunction()">Function Expression</button>
+<button onclick="arrowFunction()">Arrow Function</button>
+
+<p id="foutput"></p>
+
+<hr>
+
+<h2>3. JavaScript Events</h2>
+
+<button onclick="clickEvent()">Click Event</button>
+
+<button ondblclick="doubleClickEvent()">
+Double Click Event
+</button>
+
+<p id="eoutput"></p>
+
+<input type="text" id="myInput"
+placeholder="Type something"
+oninput="inputEvent()">
+
+<p id="inputOutput"></p>
+
+<hr>
+
+<h2>4. Event Triggers</h2>
+
+<button onclick="addEvent()">Add Event</button>
+
+<button onclick="removeEvent()">Remove Event</button>
+
+<button onclick="autoClick()">Auto Click</button>
+
+<button id="sampleButton">Sample Button</button>
+
+<p id="toutput"></p>
+
+<hr>
+
+<h2>5. Popup Boxes</h2>
+
+<button onclick="showAlert()">Alert</button>
+
+<button onclick="showConfirm()">Confirm</button>
+
+<button onclick="showPrompt()">Prompt</button>
+
+<p id="poutput"></p>
+
+<hr>
+
+<h2>6. FOOD MENU</h2>
+
+<h3>Veg Fried Rice - ₹40</h3>
+<button onclick="addFood('Veg Fried Rice',80)">Add</button>
+
+<h3>Chicken Biryani - ₹150</h3>
+<button onclick="addFood('Chicken Biryani',150)">Add</button>
+
+<h3>Masala Dosa - ₹40</h3>
+<button onclick="addFood('Masala Dosa',40)">Add</button>
+<h3>Chicken Fried rice - ₹80 </h3>
+<button onclick="addFood('Chicken Fried rice',80)">Add</button>
+
+<h3>Sandwich - ₹50</h3>
+<button onclick="addFood('Sandwich',50)">Add</button>
+
+<h3>Fresh Juice - ₹40</h3>
+<button onclick="addFood('Fresh Juice',40)">Add</button>
+
+<hr>
+
+<h2>YOUR CART</h2>
+
+<p id="cartOutput">Your cart is empty.</p>
+
+<p id="billOutput"></p>
+
+<button onclick="placeOrder()">Place Order</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
