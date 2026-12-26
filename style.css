@@ -1,23 +1,23 @@
 
 body {
-    background-color: #fff8ed;
+    background-color: #F5F3EC;
     font-family: Arial;
     padding: 20px;
 }
 
 h1 {
-    background-color: darkgreen;
-    color: white;
+    background-color: #344E41;
+    color: #FFFFFF;
     padding: 20px;
     text-align: center;
 }
 
 h2 {
-    color: darkgreen;
+    color: #344E41;
 }
 
 button {
-    background-color: orange;
+    background-color: #B58B4C;
     color: white;
     border: none;
     padding: 10px;
@@ -26,7 +26,7 @@ button {
 }
 
 button:hover {
-    background-color: darkgreen;
+    background-color: #344E41;
 }
 
 input {

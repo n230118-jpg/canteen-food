@@ -1,3 +1,4 @@
+/* 1. VARIABLES AND SCOPE */
 
 // Global variables
 var canteen = "RGUKT Canteen";
@@ -31,6 +32,8 @@ function variables() {
 }
 
 
+/* 2. JAVASCRIPT FUNCTIONS */
+
 // Normal function
 function normalFunction() {
 
@@ -41,6 +44,7 @@ function normalFunction() {
     document.getElementById("foutput").innerHTML =
         "Total = " + total(100, 2);
 }
+
 
 // Function expression
 function expressionFunction() {
@@ -53,6 +57,7 @@ function expressionFunction() {
         "GST = " + calculateGST(500);
 }
 
+
 // Arrow function
 function arrowFunction() {
 
@@ -60,6 +65,17 @@ function arrowFunction() {
 
     document.getElementById("foutput").innerHTML =
         "Discount = " + discount(500);
+}
+
+
+// IIFE function
+function iifeFunction() {
+
+    (function() {
+        document.getElementById("foutput").innerHTML =
+            "Application Initialized!";
+    })();
+
 }
 
 
@@ -72,12 +88,14 @@ function clickEvent() {
         "Button clicked!";
 }
 
+
 // Double click event
 function doubleClickEvent() {
 
     document.getElementById("eoutput").innerHTML =
         "Button double clicked!";
 }
+
 
 // Input event
 function inputEvent() {
@@ -87,6 +105,7 @@ function inputEvent() {
     document.getElementById("inputOutput").innerHTML =
         "You typed: " + value;
 }
+
 
 /* 4. EVENT TRIGGERS */
 
@@ -100,11 +119,13 @@ function addEvent() {
         "Event listener added!";
 }
 
+
 function sampleMessage() {
 
     document.getElementById("toutput").innerHTML =
         "Sample button clicked!";
 }
+
 
 // Remove event listener
 function removeEvent() {
@@ -116,12 +137,14 @@ function removeEvent() {
         "Event listener removed!";
 }
 
+
 // Automatically click another button
 function autoClick() {
 
     document.getElementById("sampleButton").click();
 
 }
+
 
 /* 5. POPUP BOXES */
 
@@ -131,6 +154,7 @@ function showAlert() {
     alert("Welcome to Campus Canteen!");
 
 }
+
 
 // Confirm
 function showConfirm() {
@@ -146,6 +170,7 @@ function showConfirm() {
 
 }
 
+
 // Prompt
 function showPrompt() {
 
@@ -160,10 +185,12 @@ function showPrompt() {
 
 }
 
+
 /* 6. FOOD MENU AND SHOPPING CART */
 
 let cartItems = [];
 let total = 0;
+
 
 // Add food
 function addFood(name, price) {
@@ -175,6 +202,7 @@ function addFood(name, price) {
     displayCart();
 
 }
+
 
 // Display cart
 function displayCart() {
@@ -203,6 +231,7 @@ function displayCart() {
         "<br><b>Final Bill: Rs." + finalAmount + "</b>";
 
 }
+
 
 /* 7. PLACE ORDER */
 
