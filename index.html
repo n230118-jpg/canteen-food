@@ -1,109 +1,143 @@
-
 <!DOCTYPE html>
-<html>
 <head>
-    <title>Campus Canteen</title>
+    <title>RGUKT Campus Canteen</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <header>
+        <h2>🍽️ RGUKT CANTEEN</h2>
 
-<h1>RGUKT CAMPUS CANTEEN</h1>
-<p>Welcome! Order your favourite food.</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Food Menu</a>
+            <a href="#cart">My Cart</a>
+        </nav>
+    </header>
+    <section class="hero" id="home">
+        <div>
+            <p class="tagline">FRESH • TASTY • DELICIOUS</p>
 
-<hr>
+            <h1>Good Food, <br>Good Mood!</h1>
 
-<h2>1. Variables and Scope</h2>
+            <p>
+                Welcome to RGUKT Campus Canteen.
+                Choose your favourite food and enjoy!
+            </p>
 
-<button onclick="variables()">Explore Variables</button>
+            <a href="#menu" class="order-btn">Explore Menu</a>
+        </div>
+    </section>
 
-<p id="voutput"></p>
+    <!-- Food Menu -->
+    <section id="menu">
+        <h2 class="section-title">Our Delicious Menu</h2>
+        <p class="subtitle">Choose your favourite food</p>
 
-<hr>
+        <div class="food-container">
 
-<h2>2. JavaScript Functions</h2>
+            <div class="food-card">
+                
 
-<button onclick="normalFunction()">Normal Function</button>
-<button onclick="expressionFunction()">Function Expression</button>
-<button onclick="arrowFunction()">Arrow Function</button>
-<button onclick="iifeFunction()">IIFE Function</button>
+                <h3>Veg Fried Rice</h3>
+                <p>Fresh and tasty vegetable fried rice.</p>
+                <h3 class="price">₹80</h3>
 
-<p id="foutput"></p>
+                <button onclick="addFood('Veg Fried Rice', 80)">
+                    Add to Cart
+                </button>
+            </div>
 
-<hr>
+            <div class="food-card">
+              
 
-<h2>3. JavaScript Events</h2>
+                <h3>Chicken Biryani</h3>
+                <p>Delicious biryani with rich flavours.</p>
+                <h3 class="price">₹150</h3>
 
-<button onclick="clickEvent()">Click Event</button>
+                <button onclick="addFood('Chicken Biryani', 150)">
+                    Add to Cart
+                </button>
+            </div>
 
-<button ondblclick="doubleClickEvent()">
-Double Click Event
-</button>
+            <div class="food-card">
+               
 
-<p id="eoutput"></p>
+                <h3>Masala Dosa</h3>
+                <p>Crispy dosa served with tasty chutney.</p>
+                <h3 class="price">₹60</h3>
 
-<input type="text" id="myInput"
-placeholder="Type something"
-oninput="inputEvent()">
+                <button onclick="addFood('Masala Dosa', 60)">
+                    Add to Cart
+                </button>
+            </div>
 
-<p id="inputOutput"></p>
+            <div class="food-card">
+               
+                <h3>Sandwich</h3>
+                <p>Fresh and yummy vegetable sandwich.</p>
+                <h3 class="price">₹50</h3>
 
-<hr>
+                <button onclick="addFood('Sandwich', 50)">
+                    Add to Cart
+                </button>
+            </div>
 
-<h2>4. Event Triggers</h2>
+            <div class="food-card">
+              
 
-<button onclick="addEvent()">Add Event</button>
+                <h3>Fresh Juice</h3>
+                <p>Refreshing fruit juice for your day.</p>
+                <h3 class="price">₹40</h3>
 
-<button onclick="removeEvent()">Remove Event</button>
+                <button onclick="addFood('Fresh Juice', 40)">
+                    Add to Cart
+                </button>
+            </div>
 
-<button onclick="autoClick()">Auto Click</button>
+        </div>
+    </section>
 
-<button id="sampleButton">Sample Button</button>
+   
+    <section id="cart" class="cart-section">
 
-<p id="toutput"></p>
+        <h2 class="section-title">Your Shopping Cart 🛒</h2>
 
-<hr>
+        <div class="cart-box">
 
-<h2>5. Popup Boxes</h2>
+            <div id="cartItems">
+                Your cart is empty.
+            </div>
 
-<button onclick="showAlert()">Alert</button>
+            <hr>
 
-<button onclick="showConfirm()">Confirm</button>
+            <p>Subtotal: ₹<span id="subtotal">0</span></p>
 
-<button onclick="showPrompt()">Prompt</button>
+            <p>GST (5%): ₹<span id="gstAmount">0</span></p>
 
-<p id="poutput"></p>
+            <p>Discount: ₹<span id="discountAmount">0</span></p>
 
-<hr>
+            <h2 class="final-total">
+                Total: ₹<span id="finalTotal">0</span>
+            </h2>
 
-<h2>6. FOOD MENU</h2>
+            <button onclick="placeOrder()" class="order-btn">
+                Place Order
+            </button>
 
-<h3>Veg Fried Rice - ₹80</h3>
-<button onclick="addFood('Veg Fried Rice',80)">Add</button>
+        </div>
 
-<h3>Chicken Biryani - ₹150</h3>
-<button onclick="addFood('Chicken Biryani',150)">Add</button>
+    </section>
 
-<h3>Masala Dosa - ₹60</h3>
-<button onclick="addFood('Masala Dosa',60)">Add</button>
+    
+    <footer>
+        <h3>RGUKT Campus Canteen</h3>
+        <p>Made with ❤️ for food lovers</p>
+        <p>© 2026 Campus Canteen</p>
+    </footer>
 
-<h3>Sandwich - ₹50</h3>
-<button onclick="addFood('Sandwich',50)">Add</button>
-
-<h3>Fresh Juice - ₹40</h3>
-<button onclick="addFood('Fresh Juice',40)">Add</button>
-
-<hr>
-
-<h2>YOUR CART</h2>
-
-<p id="cartOutput">Your cart is empty.</p>
-
-<p id="billOutput"></p>
-
-<button onclick="placeOrder()">Place Order</button>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
