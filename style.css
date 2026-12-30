@@ -199,3 +199,19 @@ footer {
 }
 
 
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+body > *:not(#particles-js) {
+    position: relative;
+    z-index: 1;
+}
+
