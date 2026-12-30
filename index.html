@@ -1,18 +1,31 @@
 <!DOCTYPE html>
 <head>
     <title>RGUKT Campus Canteen</title>
-
+    
+    
     <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
 </head>
 
 <body>
+    
+    <div id="particles-js"></div>
     <header>
         <h2>🍽️ RGUKT CANTEEN</h2>
+        <h3 id="jyo"></h3>
 
         <nav>
-            <a href="#home">Home</a>
-            <a href="#menu">Food Menu</a>
-            <a href="#cart">My Cart</a>
+            <a href="#home"></a>
+            <i class="fa-solid fa-house"></i> Home
+            </a>
+            <a href="#menu"></a>
+            <i class="fa-solid fa-utensils"></i> Food Menu
+            </a>
+            <a href="#cart"></a>
+            <i class="fa-solid fa-cart-shopping"></i> My Cart
+            </a>    
         </nav>
     </header>
     <section class="hero" id="home">
@@ -37,7 +50,7 @@
 
         <div class="food-container">
 
-            <div class="food-card">
+            <div class="food-card" >
                 
 
                 <h3>Veg Fried Rice</h3>
@@ -49,7 +62,7 @@
                 </button>
             </div>
 
-            <div class="food-card">
+            <div class="food-card" >
               
 
                 <h3>Chicken Biryani</h3>
@@ -73,7 +86,7 @@
                 </button>
             </div>
 
-            <div class="food-card">
+            <div class="food-card" >
                
                 <h3>Sandwich</h3>
                 <p>Fresh and yummy vegetable sandwich.</p>
@@ -84,7 +97,7 @@
                 </button>
             </div>
 
-            <div class="food-card">
+            <div class="food-card" >
               
 
                 <h3>Fresh Juice</h3>
@@ -136,8 +149,13 @@
         <p>Made with ❤️ for food lovers</p>
         <p>© 2026 Campus Canteen</p>
     </footer>
-
+   
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>  
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>   
     <script src="script.js"></script>
+
 
 </body>
 </html>

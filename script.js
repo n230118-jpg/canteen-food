@@ -1,4 +1,5 @@
 
+
 let cartItems = [];
 
 const gst = 5;
@@ -14,6 +15,13 @@ function addFood(name, price) {
     cartItems.push(item);
 
     displayCart();
+    Swal.fire({
+        title: "Added to Cart!",
+        text: name + " added successfully.",
+        icon: "success",
+        timer: 1500,
+        showConfirmButton: false
+    });
 
 }
 
@@ -33,11 +41,17 @@ function displayCart() {
 
     }
 
+
+    if (cartItems.length === 0) {
+        output = "Your cart is empty.";
+    }
+
     document.getElementById("cartItems").innerHTML = output;
 
 
     let gstAmount = subtotal * gst / 100;
 
+  
 
     let discount = (amount) => amount * 10 / 100;
 
@@ -46,6 +60,8 @@ function displayCart() {
     if (subtotal >= 200) {
         discountAmount = discount(subtotal);
     }
+
+  
 
     let finalTotal = subtotal + gstAmount - discountAmount;
 
@@ -59,31 +75,63 @@ function displayCart() {
 
 }
 
-function placeOrder() {
+
+async function placeOrder() {
 
     if (cartItems.length === 0) {
 
-        alert("Please add food items first!");
+        await Swal.fire({
+            title: "Empty Cart!",
+            text: "Please add food items first.",
+            icon: "warning",
+            confirmButtonText: "Okay"
+        });
 
     } else {
 
-        let answer = confirm("Do you want to place your order?");
 
-        if (answer === true) {
+        let answer = await Swal.fire({
+            title: "Confirm Your Order?",
+            text: "Do you want to place your order?",
+            icon: "question",
+            showCancelButton: true,
+            confirmButtonText: "Yes, Place Order",
+            cancelButtonText: "Cancel"
+        });
 
-            let name = prompt("Enter your name:");
+        if (answer.isConfirmed) {
+            let result = await Swal.fire({
+                title: "Enter Your Name",
+                input: "text",
+                inputPlaceholder: "Your name",
+                showCancelButton: true,
+                confirmButtonText: "Continue",
+                inputValidator: (value) => {
+                    if (!value || !value.trim()) {
+                        return "Please enter your name!";
+                    }
+                }
+            });
 
-            if (name !== null && name.trim() !== "") {
+            if (result.isConfirmed) {
 
-                alert("Thank you " + name + "! Your order is placed successfully.");
+                let name = result.value.trim();
+
+                
+
+                await Swal.fire({
+                    title: "Order Placed!",
+                    text: "Thank you " + name +
+                          "! Your order is placed successfully.",
+                    icon: "success",
+                    confirmButtonText: "Great!"
+                });
+
+                
 
                 cartItems = [];
 
                 displayCart();
-
-            } else {
-
-                alert("Please enter your name.");
 
             }
 
@@ -92,3 +140,23 @@ function placeOrder() {
     }
 
 }
+
+
+let typewriter=new Typewriter('#jyo',{
+    loop:true,
+    delay:50,
+    deleteSpeed:30
+});
+typewriter
+.typeString("Welcome to RGUKT canteen")
+.pauseFor(1500)
+.deleteAll()
+.typeString("Where u can taste good food")
+.pauseFor(1500)
+.deleteAll()
+.start();
+
+AOS.init({
+    duration: 1000,
+    once: true
+});
